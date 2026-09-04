@@ -1,46 +1,56 @@
+# Abdelrahman Fouda
 
-# 👋 Hi, I'm Abdalrahman Fouda
+**M.Sc. Electronic Engineering candidate at the University of Bologna** working across neuromorphic AI, robotics, embedded systems, and digital hardware.
 
-🎓 **Nanotechnology and Nanoelectronics Engineer** | Giza, Egypt  
-📧 **Email:** [s-abdalrahman.fouda@zewailcity.edu.eg](mailto:s-abdalrahman.fouda@zewailcity.edu.eg)  
-🔗 **LinkedIn:** [linkedin.com/in/abdalrahman-fouda](https://www.linkedin.com/in/abdalrahman-fouda-47b9181b2)  
-🐙 **GitHub:** [github.com/abdelrahman-fouda](https://github.com/abdelrahman-fouda)
+I enjoy turning research ideas into measurable engineering systems: spiking neural-network controllers in GPU-parallel simulation, TinyML models on microcontrollers, RISC-V accelerators, and transistor-level CMOS designs.
 
----
+## Selected work
 
-### 👨‍🔬 About Me
+### [Spiking Neural Networks for Reinforcement Learning in Isaac Lab](https://github.com/abdelrahman-fouda/SNN-RL-IsaacLab)
 
-I'm a senior engineer specializing in **Nanotechnology and Nanoelectronics** with a focus on VLSI, embedded systems, and electronics. My background includes expertise in **ASIC and FPGA Design**, **Computer Architecture**, and hands-on experience with **characterization techniques** like XRD, AFM, TEM, and FTIR.  
+Integrated snnTorch policies with SKRL PPO for quadcopter control in NVIDIA Isaac Lab. The tuned SNN reached **+14% peak reward over the matched MLP baseline**, while a sparsity-aware variant used **about 88% fewer spikes** at comparable reward. Reward shaping reduced control jerk by **70%**.
 
-### 🎓 Education
+`Python` · `PyTorch` · `snnTorch` · `SKRL` · `Isaac Lab` · `Reinforcement Learning`
 
-**B.S.C. in Nanotechnology and Nanoelectronics Engineering**  
-University of Science and Technology at Zewail City (2020 – 2025)
+### [TinyML Obstacle-Avoidance Robot](https://github.com/abdelrahman-fouda/TinyMLObstacleAvoidanceWheeledRobot)
 
-### 🛠️ Skills
+Built an obstacle-avoidance workflow around a Raspberry Pi Pico, range sensing, Q-learning-assisted data collection, and quantized TensorFlow Lite inference. The deployed model achieved **83.9% on-device accuracy**.
 
-- **Programming Languages:** Python, C, C++, MATLAB  
-- **Simulation Tools:** Cadence, COMSOL, Lumerical, Silvaco, Fusion360, Ansys  
-- **Cleanroom Techniques:** Photolithography, Thermal Oxidation  
-- **3D Modeling:** Intermediate in Fusion360, Blender, Unreal Engine
+`Python` · `TensorFlow Lite` · `TinyML` · `Raspberry Pi Pico` · `Embedded AI`
 
-### 📚 Academic Projects
+### [32 × 12-bit 6T SRAM in 65 nm CMOS](https://github.com/abdelrahman-fouda/Design-of-a-32-12-bits-6T-SRAM-Using-65nm-Cadence-)
 
-Some highlights of my projects include:
+Designed a 384-cell SRAM macro in Cadence Virtuoso, including the bit cell, row/column decoders, write driver, and latch-type sense amplifier. Verified read/write behavior, static noise margin, delay, power, and physical layout.
 
-- **[32×12 bits 6T SRAM Design](https://github.com/abdelrahman-fouda/Design-of-a-32-12-bits-6T-SRAM-Using-65nm-Cadence):** Layout design, schematic analysis, and performance optimization with Cadence
-- **[FM Communication System](https://github.com/abdelrahman-fouda/-FM-Communication-System):** MATLAB and LabVIEW-based FM system design
-- **[CMOS Transistor Fabrication](https://github.com/abdelrahman-fouda/-CMOS-Transistor-Fabrication-Design):** 250nm CMOS process simulation with TCAD
-- **[Automated Teller Machine (ATM) System](https://github.com/abdelrahman-fouda/-Automated-Teller-Machine-ATM-system):** Object-oriented C++ ATM system
-- **[Security System](https://github.com/abdelrahman-fouda/Security-System):** Sensor-integrated security system with FreeRTOS on Tiva C
+`Cadence Virtuoso` · `CMOS` · `Memory Design` · `Circuit Simulation` · `Layout`
 
-For a complete list of my projects, please visit my [GitHub Repositories](https://github.com/abdelrahman-fouda).
+### [Two-Stage CMOS Operational Amplifier](https://github.com/abdelrahman-fouda/Two-Stage-CMOS-operational-amplifier)
 
-### 🚀 Extracurricular Activities
+Designed and simulated a two-stage operational amplifier in 65 nm CMOS using the gm/Id methodology, transistor-level biasing, compensation, and layout-aware analysis.
 
-- **NASA Space Apps Cairo 2023 Participant**
-- Proficiency in **3D Printing** with a portfolio on [Printables](https://www.printables.com/@Matrix_601626)
+`Analog IC Design` · `Cadence Virtuoso` · `gm/Id` · `65 nm CMOS`
 
----
+## Current focus
 
-Let's connect and collaborate on exciting projects in **nanotechnology**, **electronics**, and **embedded systems**!
+- Neuromorphic computing and energy-efficient AI
+- Reinforcement learning for cyber-physical systems
+- Embedded ML and edge deployment
+- RISC-V microarchitecture and hardware acceleration
+- Digital/analog IC design and verification
+
+## Education
+
+- **M.Sc. Electronic Engineering (LM-29)** — University of Bologna, 2025–present
+- **B.Sc. Nanotechnology and Nanoelectronics Engineering, VLSI concentration** — Zewail City, 2020–2025
+
+## Core tools
+
+- **Programming:** Python, C, C++, MATLAB, Assembly
+- **Hardware:** Verilog, SystemVerilog, RISC-V, FPGA/ASIC flows
+- **AI/Robotics:** PyTorch, TensorFlow Lite, reinforcement learning, Isaac Lab
+- **EDA & simulation:** Cadence Virtuoso, ModelSim, Silvaco TCAD, COMSOL, Lumerical, Ansys, Proteus
+
+## Contact
+
+- [LinkedIn](https://www.linkedin.com/in/abdelrahman-m-fouda)
+- [Email](mailto:abdofouda9955@gmail.com)
