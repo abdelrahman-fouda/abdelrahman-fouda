@@ -8,7 +8,10 @@ I enjoy turning research ideas into measurable engineering systems: spiking neur
 
 ### [Spiking Neural Networks for Reinforcement Learning in Isaac Lab](https://github.com/abdelrahman-fouda/SNN-RL-IsaacLab)
 
-Integrated snnTorch policies with SKRL PPO for quadcopter control in NVIDIA Isaac Lab. The tuned SNN reached **+14% peak reward over the matched MLP baseline**, while a sparsity-aware variant used **about 88% fewer spikes** at comparable reward. Reward shaping reduced control jerk by **70%**.
+Three-person course project training spiking policies (snnTorch) with SKRL PPO to fly a quadcopter in NVIDIA Isaac Lab.
+
+- **My part:** reward design for smooth flight, training sweeps, and results analysis. Reward shaping cut control jerk by **70%** and orbiting around the target by **60%**, measured on the conventional (MLP) policy.
+- **Team results:** the spiking policy came within **2.3%** of the MLP in the like-for-like comparison. After a 56-configuration search, the best one reached **14% higher** peak reward than the MLP baseline. A sparsity penalty used **about 88% fewer spikes** for about 1% less reward.
 
 `Python` · `PyTorch` · `snnTorch` · `SKRL` · `Isaac Lab` · `Reinforcement Learning`
 
@@ -18,7 +21,7 @@ Built an obstacle-avoidance workflow around a Raspberry Pi Pico, range sensing, 
 
 `Python` · `TensorFlow Lite` · `TinyML` · `Raspberry Pi Pico` · `Embedded AI`
 
-### [32 × 12-bit 6T SRAM in 65 nm CMOS](https://github.com/abdelrahman-fouda/Design-of-a-32-12-bits-6T-SRAM-Using-65nm-Cadence-)
+### [32 × 12-bit 6T SRAM in 65 nm CMOS](https://github.com/abdelrahman-fouda/32x12-bit-6T-SRAM-65nm)
 
 Designed a 384-cell SRAM macro in Cadence Virtuoso, including the bit cell, row/column decoders, write driver, and latch-type sense amplifier. Verified read/write behavior, static noise margin, delay, power, and physical layout.
 
@@ -26,7 +29,7 @@ Designed a 384-cell SRAM macro in Cadence Virtuoso, including the bit cell, row/
 
 ### [Two-Stage CMOS Operational Amplifier](https://github.com/abdelrahman-fouda/Two-Stage-CMOS-operational-amplifier)
 
-Designed and simulated a two-stage operational amplifier in 65 nm CMOS using the gm/Id methodology, transistor-level biasing, compensation, and layout-aware analysis.
+Designed and simulated a two-stage operational amplifier in 65 nm CMOS using the gm/Id methodology, transistor-level biasing, and compensation. Pre-layout simulation showed about **60 dB gain**.
 
 `Analog IC Design` · `Cadence Virtuoso` · `gm/Id` · `65 nm CMOS`
 
